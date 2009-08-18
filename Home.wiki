@@ -8,6 +8,8 @@ If you've not found the errata page you want, or have additional errata to submi
 
 Before you contribute, please read [[FAQ]] first!
 
+[[Recent|Recently added books]]
+
 ----
 This page is also available in the following languages:
 

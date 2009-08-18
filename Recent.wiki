@@ -1,0 +1,17 @@
+= Recently Added Books =
+
+Actually I use this as an index, so Google Bot can crawl this wiki well.
+
+[[isbn/0072463775]]
+[[isbn/7030168526]]
+[[isbn/7100004136]]
+[[isbn/7302103097]]
+[[isbn/7303070206]]
+[[isbn/7500628439]]
+[[isbn/7560020828]]
+[[isbn/7561713770]]
+[[isbn/7806431896]]
+[[isbn/10019-1334]]
+
+[[SH/11186-50]]
+[[SH/11437-89]]

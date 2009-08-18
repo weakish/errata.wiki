@@ -6,7 +6,7 @@ Type {{{http://bitbucket.org/weakish/errata/wiki/isbn/ISBNNUMBER}}}
 
 If you've not found the errata page you want, or have additional errata to submit, please contribute to this wiki. Thanks!  Everyone can edit this wiki (but you have to login using your bitbucket account first.  Bitbucket supports login via OpenID.)
 
-Before you contribute, please read [[ContributorsFAQ]] first!
+Before you contribute, please read [[FAQ]] first!
 
 ----
 This page is also available in the following languages:

@@ -94,9 +94,9 @@ Q: What's the format of the errata pages?
 
 A: One wiki page for one book. A errata wiki page basically consist of the following information:
 
-# Page heading (a h1 heading), same as the book title
-# meta information section
-# errata section
+* Page heading (a h1 heading), same as the book title
+* meta information section
+* errata section
 
 Meta information section includes meta info of a book. You should provider alternative book title (optional), ISBN number again (for convenience, also in case you type the wrong ISBN as the page name. You can type in one format or two format as you like), author names, publisher and publish date. This information is very important, since users will search these items. Besides, you can provide additional information, like pages, price, a link to amazon.com, etc. The meta information section should be entitled as "Meta Info" (a h2 heading). And all items should be put within a table.
 

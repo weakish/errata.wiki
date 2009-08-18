@@ -5,9 +5,7 @@ Pages needs translation:
 * [[Home]]
 * [[FAQ]] 
 
-To create new translation pages, you need write access to the hg repo.
-
-The translated pages will be named as OriginalPageName/LanguageCode.wiki, for example, Home/de.wiki, Homezh_CN.wiki, etc.
+The translated pages will be named as OriginalPageName/LanguageCode, for example, Home/de, Home/zh_CN, etc.
 
 Note don't translate word by word. Consider it locailization instead of translation. 
 

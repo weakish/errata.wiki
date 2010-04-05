@@ -13,6 +13,7 @@ Actually I use this as an index, so Google Bot can crawl this wiki well.
 [[isbn/7806431896]]
 [[isbn/10019-1334]]
 [[isbn/9579907765]]
+[[isbn/7301032056]]
 
 [[SH/11186-50]]
 [[SH/11437-89]]

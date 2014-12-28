@@ -6,19 +6,14 @@ Feel free to add your questions and/or answers here.
 
 * * *
 
-Q: Why choose/abuse bitbucket?
+Q: Why choose GitHub?
 
 A:
 
-This is a temporary demo place since we've found enough people engaged. When more people show interests and contribute, we will move to more functional wiki system and a better domain.
-
-But why choose bitbucket as a temporary place? The answer is:
-
-- Based on Hg. 
+- Based on Git.
 - Free (as in free beer). 
 - Instantly created. 
 - Clean layout. 
-- OpenID supported. 
 - Stability. 
 
 * * *
@@ -33,7 +28,7 @@ Q: Do we have a maillist or irc channel?
 
 A: Not yet. If most of our members think we need one, we can create them on google group and freenode.
 
-We can do discussions on the wiki directly or use bitbucket's issue tracking system for bug and suggestions.
+We can do discussions on the wiki directly or use GitHub's issue tracking system for bug and suggestions.
 
 * * *
 
@@ -42,16 +37,16 @@ Q: How to find the errata?
 A: Usually you have the book at hand, just take a look at its ISBN number and type something like the following in the address bar of your browser:
 
 ```
-http://bitbucket.org/weakish/errata/wiki/isbn/the-isbn-number
+https://github.com/weakish/errata/wiki/ISBN_NUMBER
 ```
 
 If you don't know the isbn, you may try you luck at Google:
 
 ```
-site:bitbucket.org book title or author name
+site:github.com book title or author name
 ```
 
-You can also clone this wiki and use hg grep to search.
+You can also clone this wiki and use git grep to search.
 
 # FAQ for contributors
 
@@ -61,7 +56,7 @@ Feel free to add your own questions and /or answers.
 
 Q: Do I need to be a member to contribute?
 
-A: You don't need to be a member of this repo to contribute. You only need to register at bitbucket and bitbucket supports login via OpenID. If you prefer to use hg to edit the wiki, please contact me.
+A: You don't need to be a member of this repo to contribute. You only need to register at GitHub.
 
 * * *
 
@@ -106,7 +101,7 @@ These are only guidelines. You can use any format you like. **But please sort er
 
 Q: What's the wiki format rules?
 
-A: Creole.
+A: Markdown.
 
 * * *
 
@@ -124,5 +119,5 @@ A: Currently this wiki is avaiable in English(default) and Chinese. Please trans
 
 This page is also available in the following languages:
 
-[简体中文](FAQ%2Fzh_CN) [正體中文](FAQ%2Fzh_TW)
+[简体中文](FAQ-zh_CN) [正體中文](FAQ-zh_TW)
 

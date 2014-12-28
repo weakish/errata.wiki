@@ -10,7 +10,7 @@
 https://github.com/weakish/errata/wiki/书本的ISBN号
 ```
 
-如果你没找到想要的页面，或者有其他的勘误信息，请为此wiki做贡献。谢啦！你只要在bitbucket注册或者使用openID登录即可编辑。）
+如果你没找到想要的页面，或者有其他的勘误信息，请为此wiki做贡献。谢啦！你只要登录 GitHub 即可编辑。）
 
-在贡献之前，请先读下 [常见问答](FAQ%2Fzh_CN)！
+在贡献之前，请先读下 [常见问答](FAQ-zh_CN)！
 

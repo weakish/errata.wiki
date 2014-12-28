@@ -4,7 +4,7 @@ This is a wiki for errata pages. One wiki page for one book. If that book alread
 
 Type `https://github.com/weakish/errata/wiki/ISBN_NUMBER`
 
-If you've not found the errata page you want, or have additional errata to submit, please contribute to this wiki. Thanks! Everyone can edit this wiki (but you have to login using your bitbucket account first. Bitbucket supports login via OpenID.)
+If you've not found the errata page you want, or have additional errata to submit, please contribute to this wiki. Thanks! Everyone can edit this wiki (but you have to login using your GitHub account first.)
 
 Before you contribute, please read [FAQ](FAQ) first!
 

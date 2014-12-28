@@ -4,9 +4,9 @@
 
 * * *
 
-Q: 为何选择bitbucket?
+Q: 为何选择 GitHub?
 
-A: 暂时先放在这里。因为参与的人不多。等参与的人多一点，会移到一个更合适的wiki系统。 　　 bitbucket特性：支持hg和Creole。免费。页面比较清爽。支持OpenID。 　　
+A: 支持 git 和 markdown。免费。页面比较清爽。
 
 * * *
 
@@ -16,7 +16,7 @@ A: 暂时没有。如果大家觉得需要，可以建在google论坛和freenode
 
 * * *
 
-Q: 如何联系管理者？（比如我想hg push等等）
+Q: 如何联系管理者？（比如我想 git push 等等）
 
 A: 目前请联系weakish@gmail.com
 
@@ -26,7 +26,7 @@ Q: 如何搜索勘误？
 
 A: 通常你手头应该有书，按照首页提供的方法直接在地址栏输入url就可以。
 
-暂时还没有搜索系统。你可以尝试谷歌的站内搜索。或者用hg clone后grep。
+暂时还没有搜索系统。你可以尝试谷歌的站内搜索。或者用 git clone 后 grep。
 
 ## 贡献者常见问答
 
@@ -34,7 +34,7 @@ A: 通常你手头应该有书，按照首页提供的方法直接在地址栏�
 
 Q: 任何人都可以修改？
 
-A: 只要你有在bitbucket注册就可以。bitbucket支持使用OpenID登录。
+A: 只要你有在 GitHub 注册就可以。
 
 * * *
 
@@ -43,12 +43,11 @@ Q: 怎样创建一个新勘误页面？
 A: 直接在浏览器的地址栏输入
 
 ```
-http://bitbucket.org/weakish/errata/isbn/isbn-Num。
+https://github.com/weakish/errata/ISBN_NUMBER。
 ```
 
 你应该使用ISBN作为页面名。因为勘误和版本息息相关，而且ISBN可以保证唯一性。（书有重名的。）
 
-或者你也可以使用hg。（请联系weakish@gmail.com关于hg repo权限。）
 
 * * *
 
@@ -56,7 +55,7 @@ Q: ISBN有新旧之分，选哪个？
 
 A: 我认为无需强求一致。通常贡献者都是有书在手的，要参考的人一般也是正在看书，才到我们的wiki上来找勘误页面的。所以，ISBN号和书上印的保持一致会比较方便。也就是说，照着书上印的做就是了。如果新旧都提供了，那就从新。（支持新事物发展。）
 
-旧书的统一书号， 书号前加SH，用斜杠代替分隔号。如: SH/15235-110。同样，又有统一书号，又有ISBN的，用ISBN。
+旧书用统一书号 SH， `15235-110`。又有统一书号，又有ISBN的，用ISBN。
 
 * * *
 
@@ -81,12 +80,12 @@ A: 每个页面对应一本书。 每个页面格式如下：
 
 Q: 这个wiki的格式是什么样的？
 
-A: Creole。
+A: Markdown。
 
 * * *
 
 Q: 版权问题
 
-A: [创作共用署 名 3.0](http://creativecommons.org/licenses/by/3.0/)
+A: [创作共用署名 3.0](http://creativecommons.org/licenses/by/3.0/)
 
 * * *

@@ -4,9 +4,9 @@
 
 * * *
 
-Q: 為何選取bitbucket?
+Q: 為何選取 GitHub?
 
-A: 暫時先放在這裡。因為參與的人不多。等參與的人多一點，會移到一個更合適的wiki系統。 　　 bitbucket特徴：支援hg和Creole。免費。頁面比對清爽。支援OpenID。 　　
+A: GitHub 支援 git 和 markdown。免費。頁面比對清爽。
 
 * * *
 
@@ -16,7 +16,7 @@ A: 暫時沒有。如果大家覺得需要，可以建在google論壇和freenode
 
 * * *
 
-Q: 如何聯繫管理者？（比如我想hg push等等）
+Q: 如何聯繫管理者？（比如我想git push等等）
 
 A: 目前請聯繫weakish@gmail.com
 
@@ -26,7 +26,7 @@ Q: 如何搜索勘誤？
 
 A: 通常你手頭應該有書，按照首頁提供的方法直接在位址欄匯入url就可以。
 
-暫時還沒有搜索系統。你可以嘗試谷歌的站內搜索。或者用hg clone后grep。
+暫時還沒有搜索系統。你可以嘗試谷歌的站內搜索。或者用git clone后grep。
 
 ## 貢獻者常見問答
 
@@ -34,7 +34,7 @@ A: 通常你手頭應該有書，按照首頁提供的方法直接在位址欄�
 
 Q: 任何人都可以修改？
 
-A: 只要你有在bitbucket註冊就可以。bitbucket支援使用OpenID登入。
+A: 只要你有在 GitHub 註冊就可以。
 
 * * *
 
@@ -43,12 +43,11 @@ Q: 怎樣建立一個新勘誤頁面？
 A: 直接在瀏覽器的位址欄匯入
 
 ```
-http://bitbucket.org/weakish/errata/isbn/isbn-Num。
+https://github.com/weakish/errata/ISBN_NUMBER。
 ```
 
 你應該使用ISBN作為頁面名。因為勘誤和版本息息相關，而且ISBN可以保證唯一性。（書有重名的。）
 
-或者你也可以使用hg。（請聯繫weakish@gmail.com關于hg repo許可權。）
 
 * * *
 
@@ -56,7 +55,7 @@ Q: ISBN有新舊之分，選哪個？
 
 A: 我認為無需強求一致。通常貢獻者都是有書在手的，要參照的人一般也是正在看書，才到我們的wiki上來找勘誤頁面的。所以，ISBN號和書上印的保持一致會比對方便。也就是說，照着書上印的做就是了。如果新舊都提供了，那就從新。（支援新事物發展。）
 
-大陆舊書的統一書號， 書號前加SH，用斜杠代替分隔號。如: SH/15235-110。同樣，又有統一書號，又有ISBN的，用ISBN。
+大陆舊書用統一書號 SH，如`15235-110`。又有統一書號，又有ISBN的，用ISBN。
 
 * * *
 
@@ -81,12 +80,12 @@ A: 每個頁面對應一本書。 每個頁面格式如下：
 
 Q: 這個wiki的格式是什么樣的？
 
-A: Creole。
+A: Markdown。
 
 * * *
 
 Q: 版權問題
 
-A: [創作共用署 名 3.0](http://creativecommons.org/licenses/by/3.0/)
+A: [創作共用署名 3.0](http://creativecommons.org/licenses/by/3.0/)
 
 * * *

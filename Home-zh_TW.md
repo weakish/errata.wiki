@@ -7,7 +7,7 @@
 直接在位址欄匯入
 
 ```
-http://bitbucket.org/errata/wiki/isbn/書本的ISBN號
+https://github.com/weakish/errata/wiki/書本的ISBN號
 ```
 
 如果你沒找到想要的頁面，或者有其他的勘誤資訊，請為此wiki做貢獻。謝啦！你只要在bitbucket註冊或者使用openID登入即可編輯。）

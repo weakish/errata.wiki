@@ -8,9 +8,9 @@ If you've not found the errata page you want, or have additional errata to submi
 
 Before you contribute, please read [[FAQ]] first!
 
-[[Recent|Recently added books]]
+[[Recent]] added books.
 
 ----
 This page is also available in the following languages:
 
-[[Home/zh_CN/|简体中文]] [[Home/zh_TW|繁體中文]]
+简体中文 [[Home/zh_CN]] 繁體中文[[Home/zh_TW]]

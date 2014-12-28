@@ -14,5 +14,5 @@ Before you contribute, please read [FAQ](FAQ) first!
 
 This page is also available in the following languages:
 
-简体中文 [Home/zh\_CN](Home%2Fzh_CN) 繁體中文 [Home/zh\_TW](Home%2Fzh_TW)
+[简体中文](Home-zh_CN) [繁體中文](Home-zh_TW)
 

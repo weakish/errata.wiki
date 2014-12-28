@@ -1,3 +1,0 @@
-Mark Bates. CoffeeScript程序设计[M]. Goddy Zhao,译. 北京:人民邮电出版社,2013-1. ISBN 9787115301932.
-
-p5. 例 hello_world.html l5 `&gt;&lt;` 当作 `><`
